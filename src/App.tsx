@@ -539,7 +539,7 @@ export default function App() {
 
         </div>
         {/* Spacer to drive the scroll sequence */}
-        <div className="h-[200vh]" />
+        <div className="h-[250vh]" />
       </section>
 
 
