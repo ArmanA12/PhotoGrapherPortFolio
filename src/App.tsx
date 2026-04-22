@@ -882,10 +882,10 @@ export default function App() {
         </motion.div>
 
       </section>
-
+{/* 
       <Suspense fallback={null}>
         <PhysicsSection />
-      </Suspense>
+      </Suspense> */}
       <RedFooter />
       <Suspense fallback={null}>
         <StardustSection />
